@@ -1,0 +1,11 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+
+# Local datasets
+UCI_Credit_Card.csv
+accepted_2007_to_2018Q4.csv
+data/*.csv
+
+# Locally saved model artifacts
+*.pkl
